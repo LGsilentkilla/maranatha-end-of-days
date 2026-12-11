@@ -1,0 +1,11 @@
+name: Suggestion
+description: An idea for the mod.
+labels: [suggestion]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to see, and why? A Scripture reference is welcome if it inspired the idea.
+    validations:
+      required: true

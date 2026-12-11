@@ -1,0 +1,51 @@
+name: Bug report
+description: Something doesn't work as it should, or the game crashed.
+labels: [bug]
+body:
+  - type: input
+    id: mod_version
+    attributes:
+      label: Mod version
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft, NeoForge and GeckoLib versions
+      placeholder: "1.21.1, NeoForge 21.1.172, GeckoLib 4.9.3"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: Steps, if you know them. Mention the apocalypse stage if it matters (a seal, a trumpet, a vial...).
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Upload `logs/latest.log` (or the file in `crash-reports/`) to https://mclo.gs and paste the link.
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods or modpack
+      description: The modpack's name, or the other mods you have installed.
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where
+      options:
+        - Single player
+        - Multiplayer (server)
+        - Multiplayer (LAN)
